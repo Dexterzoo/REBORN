@@ -1,0 +1,16 @@
+touches RIEN 120
+photo essais/d01.bmp
+touches RIEN 240
+photo essais/d02.bmp
+reg
+touches START 4
+touches RIEN 120
+photo essais/d03.bmp
+touches A 4
+touches RIEN 120
+photo essais/d04.bmp
+reg
+touches A 4
+touches RIEN 180
+photo essais/d05.bmp
+reg

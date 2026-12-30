@@ -1,0 +1,20 @@
+Zelda Project Remake - double-clique sur zelda.exe (jeu.gba doit rester a cote)
+
+CLAVIER            JEU
+Fleches            se deplacer
+X                  A (parler, soulever)
+C                  B (epee)
+Q / S              L / R
+Entree             START
+Retour arriere     SELECT
+
+F6   lissage : x4, x8 (plus beau, plus lent) puis aucun
+F7   relief 3D oui / non (dehors, monde de la Lumiere)
+F8   ombres oui / non
+F9 ou molette   decor visible : x1,5 (au demarrage), x2 ou x3
+F11 ou Alt+Entree   plein ecran
+F12  capture d'image
+Tab (maintenu)      accelere le jeu
+
+Une manette compatible Xbox marche aussi.
+La sauvegarde est le fichier jeu.gba.sav : garde-le.
